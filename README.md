@@ -1,6 +1,14 @@
 # 企福AI
 #后续的项目放在这个仓库中
 
+## 下载企福 AI 工作台
+
+**[下载 Windows x64 安装器（Setup.exe）](https://github.com/lai-zha/my_project/releases/download/qifu-v1.0.0-r9-local/Qifu-Standard-1.0.0-r9-local-Windows-x64-Setup.exe)**
+
+下载完成后双击 `Qifu-Standard-1.0.0-r9-local-Windows-x64-Setup.exe` 安装。随后下载 [部署附件 ZIP](https://github.com/lai-zha/my_project/releases/download/qifu-v1.0.0-r9-local/Qifu-Standard-1.0.0-r9-Deployment-Assets.zip)，解压后打开「现场部署清单.md」，按步骤配置模型、导入 Skill 并运行报账样例。
+
+`.sha256` 文件用于校验安装器，正常安装时可以跳过。下载附件需要登录有仓库访问权限的 GitHub 账号。[查看 r9 发布页](https://github.com/lai-zha/my_project/releases/tag/qifu-v1.0.0-r9-local)
+
 ## 企福 AI 工作台 Windows 基线
 
 当前保留的版本是 **`1.0.0-r9-local`**（Windows x64）。原始 Setup 和 SHA-256 校验文件归档在 [GitHub 预发布 qifu-v1.0.0-r9-local](https://github.com/lai-zha/my_project/releases/tag/qifu-v1.0.0-r9-local)。
