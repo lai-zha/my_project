@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-21T03:14:27.8760588Z",
+  "release": {
+    "productVersion": "1.0.0.0",
+    "displayVersion": "1.0.0-r9-local",
+    "sourceCommit": "c0f44e97b682a20db613a2f5849aab9f351f29d9",
+    "buildHasLocalChanges": true,
+    "builtAt": "2026-12-11T07:45:50.078Z",
+    "distributionSource": "local-repack",
+    "updateMechanism": "external",
+    "desktopBuildHash": "f7da6d54ff7a3fd072f6d5c14731abae1c5a325997723ab7c090e579fe8191bb"
+  },
+  "checks": [
+    {
+      "name": "Desktop build and key files",
+      "passed": true,
+      "detail": "1.0.0-r9-local, Electron 44.10.2, 31 files fingerprinted"
+    },
+    {
+      "name": "Bundled Node.js",
+      "passed": true,
+      "detail": "v26.12.1"
+    },
+    {
+      "name": "Bundled Python and SQLite",
+      "passed": true,
+      "detail": "Python 3.14.9, SQLite 3.53.1, rollback verified"
+    },
+    {
+      "name": "Skill import into a temporary profile",
+      "passed": true,
+      "detail": "Folder import, duplicate preservation, and ZIP import into a separate profile verified"
+    }
+  ],
+  "sha256": {
+    "QifuStandard.exe": "0B247F76C225B74F389ADF6C757A802F2193D858462D2D95A4054FBC4E653159",
+    "resources\\app.asar": "B43841AD4DE20C4977ED229A49F5FBA63753EAF1D3451557371B431F2C40EC1A",
+    "resources\\app.asar.unpacked\\dist\\assets\\artifacts-BfNZNMFl.js": "68C785B88D356B9ACAAA6893CCA716EF22CE11F1BC837F7BA6D2A637D525DD2D",
+    "resources\\app.asar.unpacked\\dist\\assets\\browser-transport-MHyOhNDg.js": "C730BE9CAB3EEA3F48E8F5569A1754711230BA07FD8389F39253C14494E54DBB",
+    "resources\\app.asar.unpacked\\dist\\assets\\cron-CBitYb2K.js": "7078BC6A66D10CEEAAFDD9D4EEDD83FF50D2AE12638F5C63132466991B39ADDA",
+    "resources\\app.asar.unpacked\\dist\\assets\\index-_niuTO5t.js": "4F7850475C4B5A3729AC385BA538A1E3C6F7CE3D341E6AC40FA8815CDE3227B4",
+    "resources\\app.asar.unpacked\\dist\\assets\\main-DIu3DQCj.js": "6F8CE08998A0FDFACA6D203C2A3AFE2B6F29AFBCC04EE9F77EEB1A6B508D4587",
+    "resources\\app.asar.unpacked\\dist\\assets\\preview-file-B6iRiFm8.js": "8637F13BF63B6DBFFD0A94BD4A2992001769C1FE33973F3BD39C720A8BC55A9A",
+    "resources\\app.asar.unpacked\\dist\\assets\\projects-rf6WVSxo.js": "1F711C302CA682BA85646A99D4FF32A4D8F0F107BE14B184A27129853EA72A48",
+    "resources\\app.asar.unpacked\\dist\\assets\\sdk-7qFyXO8q.js": "1DDA64707DF6494326AF82F83ADB480BE753D2389962CF33B8748A1AA3FE1C3D",
+    "resources\\app.asar.unpacked\\dist\\assets\\settings-general-B0G7D79o.js": "B01E905B47FFF488A7A2876BA5D0FC001380E893A37F525E054FA029846904BD",
+    "resources\\app.asar.unpacked\\dist\\assets\\workspace-C0xRK1ll.js": "A4974CFECD1E4D7790971FDD00DEF175156CAA7328BAFE90E37DD02C9BF2A78D",
+    "resources\\app.asar.unpacked\\dist\\electron-chunk-main-TVRMPOXZ.mjs": "E778821B3B3729C2CC15CF474B2BD4FEDD7D0727165E40081910BDB5A6BA0F17",
+    "resources\\app.asar.unpacked\\dist\\electron-main.mjs": "6AE5F5038BF35DEE22119B759C4DB32B8CBA7B98C8FD9D7742853ED445A16F62",
+    "resources\\app.asar.unpacked\\dist\\electron-preload.js": "3872DC54786DB2E6C6B3CF000F86F87746CAC18B51D607D73875259413A7C760",
+    "resources\\app.asar.unpacked\\dist\\hermes-build.json": "C73EF60086C8F1B4F6F33E6ADBEC319FEB9F3D37C3DFAE14450338FC3F68057A",
+    "resources\\app.asar.unpacked\\dist\\index.html": "79601A32F511E11554B52635E96389AFC1737897070CA17D1E5A3DE90115A243",
+    "resources\\app.asar.unpacked\\dist\\renderer-manifest.json": "A5766A8597463D39A0CDD139B3A440B42F2C23364E5926153D260796AA690A6B",
+    "resources\\install-stamp.json": "30D1960563F753EC245762A7050732F392892C3D8B97CFFFC6BB9D199CFF96FD",
+    "resources\\node\\node.exe": "1C63F1417E2E26D83CA9A9EC1D548524AB1305BC7209D90EBCA56257FF0D84ED",
+    "resources\\python\\python.exe": "EE82DFC67DA9339850A0E89B618F1B04437837ED3E39CA36C7E7D33A3A7900B7",
+    "resources\\qifu_import.py": "0C463153A16E0677534F44D5BB54BABCB860B26BD95249C7A9613321E389A9C0",
+    "resources\\qifu-seed\\config.yaml": "44F993E1E9348B28441BDFA6EED8CFDF7EDE6A25C28F16BC6681F35EEEADB64F",
+    "resources\\qifu-seed\\desktop-plugins\\dsh-qifu-theme\\plugin.js": "3A3CBE7F82B096753DA740D13676625958BFBEBA50BCF1CDC4CBFA6B76F0632B",
+    "resources\\qifu-seed\\ui-preferences.json": "7748D2A14C67305C729A697327AEA09F3E347D0FBA947F0EC024C63DED461FE6",
+    "resources\\runtime\\hermes_cli\\main.py": "C519451EC4AC8237289799B4FF21F233ADF17117BCD85598EF5ADF3649DFE0AF",
+    "resources\\runtime\\hermes_state.py": "55373FAE961FD8B1D928D0E6DFE0FD5D9AD5588AE3E154B432F9AB9440C003E9",
+    "resources\\runtime\\run_agent.py": "87C33A54904BC99460D9C2BE6E85A30B4B44F353B728333EDA0BE5AE49D34B38",
+    "resources\\runtime\\tools\\skills_guard.py": "874A0774A4ED6AFDAE066AC34655F93AEE19680B4C6F853B58328FF0F5A6EC02",
+    "resources\\runtime\\uv.lock": "B2809C540CC550B192E2112C415183E559CE7472BEA6F0BE61238C3830AA4DEA",
+    "version": "AABB2C631B0164D35458D04E0505D7FBE29BC899C563D9B400480AB9860755B0"
+  }
+}
