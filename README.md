@@ -1,4 +1,4 @@
-# my_project
+# 企福AI
 #后续的项目放在这个仓库中
 
 ## 企福 AI 工作台 Windows 基线
